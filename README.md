@@ -1,4 +1,34 @@
-# Getting Started with Create React App
+# Deepika's Portfolio Website
+
+A modern, impressive portfolio website inspired by the Colorlib Jackson template. Features a stunning hero section with profile photo and banner, smooth animations, and a professional design.
+
+## 🎨 Features
+
+- **Modern Hero Section** with banner background and profile photo
+- **Smooth Animations** and transitions throughout
+- **Responsive Design** that works on all devices
+- **Professional Styling** with gradient effects and modern typography
+- **Interactive Components** with hover effects and animations
+
+## 📸 Adding Your Images
+
+To add your profile photo and banner image:
+
+1. **Profile Photo**: 
+   - Place your profile photo in the `public` folder
+   - Name it `profile-photo.jpg` (or update the path in `src/components/Summary.js`)
+   - Recommended size: 400x400px or larger (square image works best)
+   - The image will be automatically cropped to a circle
+
+2. **Banner Image**:
+   - Place your banner image in the `public` folder
+   - Name it `banner.png` (or update the path in `src/App.css`)
+   - Recommended size: 1920x1080px or larger (landscape orientation)
+   - The banner will be used as the background for the hero section
+
+If you don't add these images, the site will use placeholder images automatically.
+
+## 🚀 Getting Started
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
